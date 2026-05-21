@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YusufAni — Anime Platform</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">YUSUF<span>ANI</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html" class="active">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+  
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="anime.html" class="active">Anime</a>
+    <a href="genres.html">Genres</a>
+    <a href="top.html">Top 50</a>
+</div>
+
+  <div class="page-hero">
+    <div class="page-hero-bg" id="pageBg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="hero-badge">MyAnimeList Data</div>
+      <h1 class="page-hero-title">ANI<span style="color:var(--primary)">ME</span></h1>
+      <div class="search-wrap" style="margin-top:28px;">
+        <input type="text" class="search-input" id="searchInput" placeholder="Search anime... (e.g., Naruto, Death Note)" />
+        <button class="btn btn-primary" id="searchBtn">Search</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-label">Seasonal Anime</div>
+        <h2 class="section-title">This <span style="color:var(--primary)">Season</span></h2>
+      </div>
+      <div class="season-controls">
+        <select class="season-select" id="yearSelect"></select>
+        <select class="season-select" id="seasonSelect">
+          <option value="winter">Winter</option>
+          <option value="spring">Spring</option>
+          <option value="summer">Summer</option>
+          <option value="fall">Fall</option>
+        </select>
+        <button class="btn btn-outline" id="seasonBtn">Fetch</button>
+      </div>
+    </div>
+    <div id="seasonGrid" class="cards-grid"></div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-label">Popular</div>
+        <h2 class="section-title" id="popularTitle">Popular <span style="color:var(--primary)">Anime</span></h2>
+      </div>
+    </div>
+    <div id="popularGrid" class="cards-grid"></div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">YUSUF<span>ANI</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+    <p class="footer-text">© 2026 YusufAni — Powered by Jikan API. All data belongs to MyAnimeList.</p>
+  </footer>
+
+  <script src="js/anime.js"></script>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+   
+    mobileMenu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>

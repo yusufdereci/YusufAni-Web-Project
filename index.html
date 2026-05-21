@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YusufAni — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">YUSUF<span>ANI</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+  
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" class="active">Home</a>
+    <a href="anime.html">Anime</a>
+    <a href="genres.html">Genres</a>
+    <a href="top.html">Top 50</a>
+</div>
+
+  <section class="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-bottom"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Welcome to the Anime Universe</div>
+      <h1 class="hero-title">YUSUF<span class="accent">ANI</span></h1>
+      <p class="hero-subtitle">Discover your favorites among thousands of anime titles, filter by genres, and explore the top-rated shows seamlessly.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="anime.html" class="btn btn-primary">Explore Anime</a>
+        <a href="top.html" class="btn btn-outline">Top 50 List</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section reveal" id="about">
+    <div class="section-header">
+      <div>
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">What is <span style="color:var(--primary)">YusufAni?</span></h2>
+      </div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>YusufAni is a modern discovery platform designed for anime enthusiasts. By querying the massive MyAnimeList database in real-time, it provides you with the most up-to-date and accurate information.</p>
+        <p>Track seasonal anime, explore by genres, examine top rankings, and access detailed information about any anime with a single click. Read overviews, watch trailers, and make your choice.</p>
+        <a href="anime.html" class="btn btn-primary" style="margin-top:8px;">Get Started</a>
+      </div>
+      <div class="about-stats">
+        <div class="about-stat-card">
+          <div class="about-stat-num">25K+</div>
+          <div class="about-stat-label">Anime Titles</div>
+        </div>
+        <div class="about-stat-card">
+          <div class="about-stat-num">1M+</div>
+          <div class="about-stat-label">User Reviews</div>
+        </div>
+        <div class="about-stat-card">
+          <div class="about-stat-num">50+</div>
+          <div class="about-stat-label">Genres</div>
+        </div>
+        <div class="about-stat-card">
+          <div class="about-stat-num">4</div>
+          <div class="about-stat-label">Seasons / Year</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section reveal" id="reviews">
+    <div class="section-header">
+      <div>
+        <div class="section-label">User Reviews</div>
+        <h2 class="section-title">What They <span style="color:var(--primary)">Say</span></h2>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">Thanks to YusufAni, I can easily find the anime I want to watch. The search feature is incredibly fast and the detail pages are packed with rich information.</p>
+        <div class="review-author">
+          <div class="review-avatar">K</div>
+          <div>
+            <div class="review-name">Kerem Aslan</div>
+            <div class="review-handle">@kerem_otaku</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">The filtering feature by genres is amazing. I discovered 10 new anime within an hour while looking for romance. The design is absolutely stunning as well.</p>
+        <div class="review-author">
+          <div class="review-avatar">Z</div>
+          <div>
+            <div class="review-name">Zeynep Kaya</div>
+            <div class="review-handle">@zeynep_chan</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-quote">"</div>
+        <p class="review-text">The Top 50 list was exactly what I was looking for. It is a perfect starting point for beginners who want to get into anime. Everything runs very smoothly.</p>
+        <div class="review-author">
+          <div class="review-avatar">M</div>
+          <div>
+            <div class="review-name">Mert Yildiz</div>
+            <div class="review-handle">@mert_sensei</div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section reveal" id="contact">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Get in <span style="color:var(--primary)">Touch</span></h2>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input type="text" class="form-input" placeholder="Enter your name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-input" placeholder="example@mail.com" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group form-full">
+          <label class="form-label">Subject</label>
+          <input type="text" class="form-input" placeholder="Subject of your message" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group form-full">
+          <label class="form-label">Your Message</label>
+          <textarea class="form-textarea" placeholder="Type your message here..."></textarea>
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="handleContact(event)">Send Message</button>
+      <div id="contactMsg" style="margin-top:16px;font-family:var(--font-ui);font-size:14px;letter-spacing:1px;color:var(--primary);display:none;">✓ Your message has been received, thank you!</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">YUSUF<span>ANI</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+    <p class="footer-text">© 2026 YusufAni — Powered by Jikan API. All data belongs to MyAnimeList.</p>
+  </footer>
+
+  <script src="js/index.js"></script>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    
+    mobileMenu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YusufAni — Top 50</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">YUSUF<span>ANI</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html" class="active">Top 50</a></li>
+    </ul>
+  
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="anime.html">Anime</a>
+    <a href="genres.html">Genres</a>
+    <a href="top.html" class="active">Top 50</a>
+</div>
+
+  <div class="page-hero">
+    <div class="page-hero-bg" id="pageBg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="hero-badge">Top Rated Anime</div>
+      <h1 class="page-hero-title">TOP <span style="color:var(--primary)">50</span></h1>
+      <p style="color:var(--muted);font-family:var(--font-body);font-size:15px;margin-top:12px;font-weight:300;">The top 50 anime titles ranked by MyAnimeList user scores.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-label">Rankings</div>
+        <h2 class="section-title">Top <span style="color:var(--primary)">Anime</span></h2>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <button class="genre-pill active" data-filter="bypopularity" id="filterPop">Most Popular</button>
+        <button class="genre-pill" data-filter="favorite" id="filterFav">Most Favorite</button>
+        <button class="genre-pill" data-filter="airing" id="filterAir">Airing</button>
+      </div>
+    </div>
+    <div id="topList" class="top-list"></div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">YUSUF<span>ANI</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+    <p class="footer-text">© 2026 YusufAni — Powered by Jikan API. All data belongs to MyAnimeList.</p>
+  </footer>
+
+  <script src="js/top.js"></script>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    
+    mobileMenu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>

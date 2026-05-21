@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YusufAni — Details</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">YUSUF<span>ANI</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+  
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="anime.html">Anime</a>
+    <a href="genres.html">Genres</a>
+    <a href="top.html">Top 50</a>
+</div>
+
+  <div id="loadingState" class="state-wrap" style="min-height:100vh;">
+    <div class="loader"></div>
+    <div class="state-text">Loading anime details...</div>
+  </div>
+
+  <div id="errorState" class="state-wrap" style="min-height:100vh;display:none;">
+    <div class="error-icon">⚠</div>
+    <div class="state-title">Error</div>
+    <div class="state-text" id="errorMsg">An error occurred while loading data. Please try again.</div>
+    <a href="javascript:history.back()" class="btn btn-outline" style="margin-top:16px;">← Go Back</a>
+  </div>
+
+  <div id="detailContent" style="display:none;">
+    <div class="detail-hero">
+      <div class="detail-hero-bg" id="detailBg"></div>
+      <div class="detail-hero-overlay"></div>
+      <div style="position:absolute;bottom:0;left:0;right:0;max-width:1400px;margin:0 auto;">
+        <div class="detail-content">
+          <div class="detail-poster">
+            <img id="detailPoster" src="" alt="Poster" />
+          </div>
+          <div class="detail-info">
+            <div class="detail-genres" id="detailGenres"></div>
+            <h1 class="detail-title" id="detailTitle"></h1>
+            <div class="detail-stats">
+              <div class="detail-stat">
+                <div class="detail-stat-label">Score</div>
+                <div class="detail-stat-value score" id="detailScore"></div>
+              </div>
+              <div class="detail-stat">
+                <div class="detail-stat-label">Episodes</div>
+                <div class="detail-stat-value" id="detailEps"></div>
+              </div>
+              <div class="detail-stat">
+                <div class="detail-stat-label">Year</div>
+                <div class="detail-stat-value" id="detailYear"></div>
+              </div>
+              <div class="detail-stat">
+                <div class="detail-stat-label">Type</div>
+                <div class="detail-stat-value" id="detailType"></div>
+              </div>
+              <div class="detail-stat">
+                <div class="detail-stat-label">Status</div>
+                <div class="detail-stat-value" id="detailStatus" style="font-size:16px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-body">
+      <div>
+        <div class="detail-synopsis-title"><span>SYN</span>OPSIS</div>
+        <p class="synopsis-text" id="detailSynopsis"></p>
+        <a href="javascript:history.back()" class="btn btn-outline" style="margin-top:32px;">← Go Back</a>
+      </div>
+      <div>
+        <div class="detail-trailer-title"><span>TRAI</span>LER</div>
+        <div class="trailer-wrap" id="trailerWrap"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">YUSUF<span>ANI</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+    <p class="footer-text">© 2026 YusufAni — Powered by Jikan API. All data belongs to MyAnimeList.</p>
+  </footer>
+
+  <script src="js/detail.js"></script>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    
+    mobileMenu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>

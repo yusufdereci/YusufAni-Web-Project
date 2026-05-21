@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YusufAni — Genres</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">YUSUF<span>ANI</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html" class="active">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+  
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="anime.html">Anime</a>
+    <a href="genres.html" class="active">Genres</a>
+    <a href="top.html">Top 50</a>
+</div>
+
+  <div class="page-hero">
+    <div class="page-hero-bg" id="pageBg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="hero-badge">Category Discovery</div>
+      <h1 class="page-hero-title">GEN<span style="color:var(--primary)">RES</span></h1>
+      <p style="color:var(--muted);font-family:var(--font-body);font-size:15px;margin-top:12px;font-weight:300;">Click on a genre to explore its top anime.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-label">Categories</div>
+        <h2 class="section-title">Select <span style="color:var(--primary)">Genre</span></h2>
+      </div>
+    </div>
+    <div id="genreGrid" class="genre-grid"></div>
+
+    <div id="resultHeader" style="margin-top:60px;display:none;">
+      <div class="section-header">
+        <div>
+          <div class="section-label" id="resultLabel">Results</div>
+          <h2 class="section-title" id="resultTitle"></h2>
+        </div>
+      </div>
+    </div>
+    <div id="resultGrid" class="cards-grid"></div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">YUSUF<span>ANI</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="anime.html">Anime</a></li>
+      <li><a href="genres.html">Genres</a></li>
+      <li><a href="top.html">Top 50</a></li>
+    </ul>
+    <p class="footer-text">© 2026 YusufAni — Powered by Jikan API. All data belongs to MyAnimeList.</p>
+  </footer>
+
+  <script src="js/genres.js"></script>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+  
+    mobileMenu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>
